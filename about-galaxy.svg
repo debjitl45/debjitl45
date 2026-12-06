@@ -51,7 +51,7 @@
  <path d="M550 216 V202 M550 382 V368 M474 292 H460 M640 292 H626 M496 238 L486 228 M614 356 L604 346 M604 238 L614 228 M486 356 L496 346"/>
 </g>
 <circle cx="550" cy="292" r="65" fill="none" stroke="#ffd36c" stroke-opacity=".45" stroke-width="1.5"/>
-<text x="550" y="300" fill="#4a2109" font-family="Arial,sans-serif" font-size="13" font-weight="900" text-anchor="middle" letter-spacing="1.5">CORE SKILLS</text>
+<text x="550" y="300" fill="#ffffff" font-family="Arial,sans-serif" font-size="13" font-weight="900" text-anchor="middle" letter-spacing="1.5" stroke="#7c2d12" stroke-width=".7" paint-order="stroke">CORE SKILLS</text>
 <!-- rotating orbit groups -->
 <g transform="translate(550 292)">
  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
