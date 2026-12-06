@@ -1,33 +1,268 @@
-# Welcome Visitor! 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Sans+swrif&color=%2324F720&multiline=true&height=60&lines=Cooking...)](https://git.io/typing-svg)
+<!-- ═══════════════════════ HERO SECTION ═══════════════════════ -->
+
+<div align="center">
+
+# 👋 Hey, I'm Debjit Karmakar
+
+### Software Engineer | Java Backend Developer | Distributed Systems Enthusiast
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Building+scalable+backend+systems;Java+%7C+Spring+Boot+%7C+Kafka;Breaking+things+to+understand+them;Debugging+production+since+Monday;Eat.+Sleep.+Code.+Repeat.)](https://git.io/typing-svg)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/debjitkarmakar/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/debjitl45)
+[![Play Store](https://img.shields.io/badge/Google_Play-My_App-34A853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.yourname.javainterviewmaster)
+[![Profile Views](https://komarev.com/ghpvc/?username=debjitl45&style=for-the-badge&color=blueviolet)](https://github.com/debjitl45)
+
+</div>
+
+---
+
+<!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
+
+## 🧑‍💻 About Me
+
+```java
+public class SoftwareEngineer {
+
+    String name = "Debjit Karmakar";
+    String role = "Software Engineer";
+
+    String[] interests = {
+        "Backend Engineering",
+        "Distributed Systems",
+        "System Design",
+        "Open Source",
+        "FinTech"
+    };
+
+    String[] currentlyWorkingWith = {
+        "Java", "Spring Boot", "Kafka",
+        "SQL", "Python", "React"
+    };
+
+    String currentMission =
+        "Building scalable systems and solving interesting problems.";
+
+    void life() {
+        while (alive) {
+            code();
+            learn();
+            debug();
+            repeat();
+        }
+    }
+}
+```
+
+- 🔭 Building backend applications and developer-focused products.
+- ☕ Passionate about Java, Spring Boot and JVM internals.
+- ⚡ Exploring distributed systems, Kafka and system architecture.
+- 🧠 Interested in concurrency, performance optimization and scalable systems.
+- 🚀 Built **Aikar**, an open-source Indian income tax calculator.
+- 📱 Creator of **Java InterviewMaster**, an Android interview preparation app.
+- 🌱 Constantly learning something new and occasionally breaking production.
+
+**Fun fact:** I believe every production bug is just an undocumented feature waiting to be discovered.
+
+---
+
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+
+## ⚙️ Tech Arsenal
+
+### Languages
+
 <p align="left">
-    - 🔥 Get-Go: Eat, Sleep, Code, Repeat<br>
-    - 🌟 Checkout my <a href="https://github.com/debjitl45?tab=repositories">projects</a> and leave a <b><i>STAR</i></b><br>
-    - 🤔 Ask me about: <b><i>Java,C++,Python or my projects</i></b><br>
-    - 📫 You can reach me on<b><a href="https://www.linkedin.com/in/debjitkarmakar/"> Linkedin</a></b><br>
-    - 💡 Currently I'm learning distributed systems<br>
-    - 🔗 Following me, is <b><i>FREE</i></b>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts" />
 </p>
 
-<br>
+### Backend & Database
 
-<h1 align="left">Github Stats</h1>
-<p align="center" style="width: 100%;">
-    <img align="center" style="width: 100%;" src="https://raw.githubusercontent.com/debjitl45/debjitl45/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="debjitl45" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,kafka,nodejs,mysql,postgres,mongodb,redis" />
 </p>
 
-<p align="center" style="width: 100%;">
-    <span style="width: 100%;">
-        <img align="center" style="width: 49%;" src="https://github-readme-streak-stats.herokuapp.com/?user=debjitl45&theme=onedark" alt="debjitl45" />
-        <img align="center" style="width: 49%;" src="https://github-readme-stats.vercel.app/api?username=debjitl45&show_icons=true&locale=en&theme=onedark" alt="NobleMajo" />
-    </span>
+### Frontend & Mobile
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,angular,vite,tailwind,android" />
 </p>
 
+### Cloud, DevOps & Tools
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,idea,vscode" />
+</p>
 
+---
 
+<!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
 
+## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### ☕ Java InterviewMaster
 
+An interactive Java interview preparation and SDE Life Simulator app.
+
+- Advanced Java concepts
+- Interview preparation
+- Interactive flashcards
+- Software engineering challenges
+
+<a href="https://play.google.com/store/apps/details?id=com.yourname.javainterviewmaster">
+<img src="https://img.shields.io/badge/Download-Google_Play-34A853?style=for-the-badge&logo=google-play"/>
+</a>
+
+<a href="https://github.com/debjitl45/senior-java-interview-app">Source Code →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💰 Aikar – Indian Tax Calculator
+
+An open-source Python-based Indian income tax calculator.
+
+- Old and New Tax Regimes
+- Capital Gains calculations
+- Budget 2025 tax rules
+- Marginal relief calculations
+
+<a href="https://github.com/debjitl45/aikar">
+<img src="https://img.shields.io/badge/Explore-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ═══════════════════════ GITHUB STATS ═══════════════════════ -->
+
+## 📊 GitHub Command Center
+
+<div align="center">
+
+### 🏆 GitHub Achievements
+
+<img src="https://github-profile-trophy.vercel.app/?username=debjitl45&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" />
+
+<br/><br/>
+
+### 📈 Statistics Dashboard
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=debjitl45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" width="100%" />
+</td>
+<td width="50%">
+<img src="https://streak-stats.demolab.com?user=debjitl45&theme=tokyonight&hide_border=true" width="100%" />
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debjitl45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" />
+</td>
+<td width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=debjitl45&theme=tokyonight&utcOffset=5.5" width="100%" />
+</td>
+</tr>
+</table>
+
+### 📉 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=debjitl45&bg_color=1a1b27&color=70a5fd&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" />
+
+### 📅 Profile Summary
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=debjitl45&theme=tokyonight" width="100%" />
+
+</div>
+
+---
+
+<!-- ═══════════════════════ SPACE INVADERS ═══════════════════════ -->
+
+## 👾 Commit Invaders – Defend Your Contributions!
+
+<div align="center">
+
+**Your commits have attracted aliens. Time to defend your code!**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/debjitl45/debjitl45/output/commit-invaders-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/debjitl45/debjitl45/output/commit-invaders.svg">
+  <img alt="Space Invaders attacking my GitHub contributions" src="https://raw.githubusercontent.com/debjitl45/debjitl45/output/commit-invaders.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ MARIO CONTRIBUTION GAME ═══════════════════════ -->
+
+## 🍄 Super Mario – The Contribution Adventure
+
+<div align="center">
+
+**Every commit is a block. Every contribution is another level.**
+
+<img src="https://raw.githubusercontent.com/debjitl45/debjitl45/main/mario_contribution.svg" width="100%" alt="Mario jumping across my GitHub contribution blocks"/>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ SNAKE ANIMATION ═══════════════════════ -->
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/debjitl45/debjitl45/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/debjitl45/debjitl45/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/debjitl45/debjitl45/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+I'm always interested in discussing backend engineering, Java, distributed systems, open-source projects and interesting technical challenges.
+
+<a href="https://www.linkedin.com/in/debjitkarmakar/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/debjitl45">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://play.google.com/store/apps/details?id=com.yourname.javainterviewmaster">
+<img src="https://img.shields.io/badge/Play_Store-Try_My_App-34A853?style=for-the-badge&logo=google-play"/>
+</a>
+
+<br/><br/>
+
+### 💻 Eat. Sleep. Code. Debug. Repeat.
+
+**Thanks for visiting! Leave a ⭐ if you find something interesting.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+
+</div>
