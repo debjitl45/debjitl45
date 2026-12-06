@@ -23,48 +23,21 @@
 
 ## 🧑‍💻 About Me
 
-```java
-public class SoftwareEngineer {
+<div align="center">
 
-    String name = "Debjit Karmakar";
-    String role = "Software Engineer";
+<img src="https://raw.githubusercontent.com/debjitl45/debjitl45/main/about-galaxy.svg" width="100%" alt="Animated solar system showing my engineering universe: Java, Spring Boot, Kafka, Python, React, SQL and Cloud"/>
 
-    String[] interests = {
-        "Backend Engineering",
-        "Distributed Systems",
-        "System Design",
-        "Open Source",
-        "FinTech"
-    };
+### 🌌 Exploring the universe of software, one system at a time.
 
-    String[] currentlyWorkingWith = {
-        "Java", "Spring Boot", "Kafka",
-        "SQL", "Python", "React"
-    };
+</div>
 
-    String currentMission =
-        "Building scalable systems and solving interesting problems.";
+- ☕ **Core orbit:** Java, Spring Boot, Kafka and backend engineering.
+- 🛰️ **Expanding universe:** Distributed systems, system design, concurrency and cloud.
+- 🌍 **Side quests:** Python, React, open source and FinTech.
+- 🚀 **Built so far:** [Aikar](https://github.com/debjitl45/aikar) and [Java InterviewMaster](https://github.com/debjitl45/senior-java-interview-app).
 
-    void life() {
-        while (alive) {
-            code();
-            learn();
-            debug();
-            repeat();
-        }
-    }
-}
-```
+**Mission:** Build useful things, understand how they work, and keep pushing the boundaries.
 
-- 🔭 Building backend applications and developer-focused products.
-- ☕ Passionate about Java, Spring Boot and JVM internals.
-- ⚡ Exploring distributed systems, Kafka and system architecture.
-- 🧠 Interested in concurrency, performance optimization and scalable systems.
-- 🚀 Built **Aikar**, an open-source Indian income tax calculator.
-- 📱 Creator of **Java InterviewMaster**, an Android interview preparation app.
-- 🌱 Constantly learning something new and occasionally breaking production.
-
-**Fun fact:** I believe every production bug is just an undocumented feature waiting to be discovered.
 
 ---
 
