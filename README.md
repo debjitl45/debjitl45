@@ -152,7 +152,7 @@ An open-source Python-based Indian income tax calculator.
 ### 🏆 Achievements & Statistics Dashboard
 
 <!-- Generated daily by .github/workflows/metrics.yml -->
-<img src="https://raw.githubusercontent.com/debjitl45/debjitl45/main/metrics.svg" alt="GitHub achievements, statistics, languages and contribution activity" width="100%" />
+<img src="https://raw.githubusercontent.com/debjitl45/debjitl45/main/github-metrics.svg" alt="GitHub achievements, statistics, languages and contribution activity" width="100%" />
 
 <br/><br/>
 
