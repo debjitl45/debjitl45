@@ -98,48 +98,6 @@ public class SoftwareEngineer {
 
 ---
 
-<!-- ═══════════════════════ DEVELOPER POWER SCANNER ═══════════════════════ -->
-
-## ⚡ Developer Power-Level Scanner
-
-<div align="center">
-
-**SCOUTER ONLINE // SCANNING GITHUB ACTIVITY**
-
-<img src="https://img.shields.io/badge/SCOUTER-ONLINE-00E5FF?style=for-the-badge&logo=dragonframe&logoColor=white" />
-<img src="https://img.shields.io/badge/CLASS-BACKEND_ENGINEER-7C4DFF?style=for-the-badge" />
-
-<br/><br/>
-
-<table>
-<tr>
-<td align="center" width="50%">
-
-**⚡ OVERALL POWER LEVEL**
-
-<img src="https://github-readme-stats.vercel.app/api?username=debjitl45&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=E6EDF3&ring_color=00E5FF&include_all_commits=true" width="100%" alt="GitHub developer statistics" />
-
-</td>
-<td align="center" width="50%">
-
-**🧬 LANGUAGE POWER DISTRIBUTION**
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debjitl45&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=E6EDF3&langs_count=8" width="100%" alt="Most used programming languages" />
-
-</td>
-</tr>
-</table>
-
-**📡 LIVE SCAN: CONTRIBUTION ACTIVITY**
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=debjitl45&bg_color=0D1117&color=00E5FF&line=7C4DFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
-<sub>Power level is represented by live GitHub statistics — not a fabricated score. Data availability depends on the stats services.</sub>
-
-</div>
-
----
-
 <!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
 
 ## 🚀 Featured Projects
