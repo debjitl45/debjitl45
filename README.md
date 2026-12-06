@@ -150,36 +150,12 @@ An open-source Python-based Indian income tax calculator.
 
 <div align="center">
 
-### 🏆 GitHub Achievements
+### 🏆 Achievements & Statistics Dashboard
 
-<img src="https://github-profile-trophy.vercel.app/?username=debjitl45&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" />
+<!-- Generated daily by .github/workflows/metrics.yml -->
+<img src="https://raw.githubusercontent.com/debjitl45/debjitl45/main/metrics.svg" alt="GitHub achievements, statistics, languages and contribution activity" width="100%" />
 
 <br/><br/>
-
-### 📈 Statistics Dashboard
-
-<table>
-<tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=debjitl45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" width="100%" />
-</td>
-<td width="50%">
-<img src="https://streak-stats.demolab.com?user=debjitl45&theme=tokyonight&hide_border=true" width="100%" />
-</td>
-</tr>
-<tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=debjitl45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" />
-</td>
-<td width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=debjitl45&theme=tokyonight&utcOffset=5.5" width="100%" />
-</td>
-</tr>
-</table>
-
-### 📉 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=debjitl45&bg_color=1a1b27&color=70a5fd&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" />
 
 ### 📅 Profile Summary
 
