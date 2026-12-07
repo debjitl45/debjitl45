@@ -424,7 +424,7 @@
   <rect x="376" y="54" width="10" height="10" class="empty" />
   <rect x="376" y="68" width="10" height="10" class="lvl4" />
   <rect x="376" y="82" width="10" height="10" class="empty" />
-  <rect x="376" y="96" width="10" height="10" class="lvl2" />
+  <rect x="376" y="96" width="10" height="10" class="lvl1" />
   <rect x="376" y="110" width="10" height="10" class="empty" />
   <rect x="376" y="124" width="10" height="10" class="empty" />
   <rect x="390" y="40" width="10" height="10" class="lvl4" />
@@ -439,12 +439,12 @@
   <rect x="404" y="68" width="10" height="10" class="empty" />
   <rect x="404" y="82" width="10" height="10" class="empty" />
   <rect x="404" y="96" width="10" height="10" class="empty" />
-  <rect x="404" y="110" width="10" height="10" class="lvl3" />
+  <rect x="404" y="110" width="10" height="10" class="lvl1" />
   <rect x="404" y="124" width="10" height="10" class="empty" />
   <rect x="418" y="40" width="10" height="10" class="empty" />
-  <rect x="418" y="54" width="10" height="10" class="lvl2" />
+  <rect x="418" y="54" width="10" height="10" class="lvl1" />
   <rect x="418" y="68" width="10" height="10" class="empty" />
-  <rect x="418" y="82" width="10" height="10" class="lvl4" />
+  <rect x="418" y="82" width="10" height="10" class="lvl2" />
   <rect x="418" y="96" width="10" height="10" class="empty" />
   <rect x="418" y="110" width="10" height="10" class="empty" />
   <rect x="418" y="124" width="10" height="10" class="empty" />
@@ -617,6 +617,7 @@
   <rect x="754" y="110" width="10" height="10" class="empty" />
   <rect x="754" y="124" width="10" height="10" class="empty" />
   <rect x="768" y="40" width="10" height="10" class="lvl4" />
+  <rect x="768" y="54" width="10" height="10" class="empty" />
   <g transform="translate(124, 95)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.135;0.165;1" dur="20s" repeatCount="indefinite" />
@@ -663,13 +664,6 @@
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.449;0.479;1" dur="20s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.449;0.479;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(418, 70)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
