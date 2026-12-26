@@ -621,7 +621,8 @@
   <rect x="768" y="68" width="10" height="10" class="empty" />
   <rect x="768" y="82" width="10" height="10" class="empty" />
   <rect x="768" y="96" width="10" height="10" class="empty" />
-  <rect x="768" y="110" width="10" height="10" class="empty" />
+  <rect x="768" y="110" width="10" height="10" class="lvl2" />
+  <rect x="768" y="124" width="10" height="10" class="empty" />
   <g transform="translate(96, 95)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.102;0.132;1" dur="20s" repeatCount="indefinite" />
@@ -726,7 +727,7 @@
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,93; 0,93" keyTimes="0;0.929;0.979;1" dur="20s" repeatCount="indefinite" />
     <polygon points="782,35 797,35 797,45" fill="#00A800" stroke="#000"/>
   </g>
-  <path id="parkour-path" d="M 14 138 L 14 94  Q 27.0 15 40 40 Q 47.0 15 54 124 L 68 124 L 82 124 Q 89.0 74 96 99 Q 103.0 74 110 124 L 124 124 L 138 124 Q 145.0 74 152 99 Q 159.0 74 166 124 L 180 124 L 194 124 Q 201.0 74 208 99 Q 215.0 74 222 124 L 236 124 L 250 124 Q 257.0 74 264 99 Q 271.0 74 278 124 L 292 124 L 306 124 Q 313.0 74 320 99 Q 327.0 74 334 124 Q 341.0 29 348 54 Q 355.0 1 362 26 Q 369.0 1 376 96 Q 383.0 15 390 40 Q 397.0 15 404 124 L 418 124 L 432 124 Q 439.0 74 446 99 Q 453.0 74 460 124 L 474 124 L 488 124 Q 495.0 74 502 99 Q 509.0 74 516 124 L 530 124 L 544 124 Q 551.0 74 558 99 Q 565.0 74 572 124 L 586 124 L 600 124 Q 607.0 74 614 99 Q 621.0 74 628 124 L 642 124 L 656 124 Q 663.0 74 670 99 Q 677.0 74 684 124 L 698 124 L 712 124 Q 719.0 74 726 99 Q 733.0 1 740 26 Q 747.0 1 754 124 L 768 124 Q 778 104 793 40  L 793 124  L 847 124 " fill="none" stroke="none" />
+  <path id="parkour-path" d="M 14 138 L 14 94  Q 27.0 15 40 40 Q 47.0 15 54 124 L 68 124 L 82 124 Q 89.0 74 96 99 Q 103.0 74 110 124 L 124 124 L 138 124 Q 145.0 74 152 99 Q 159.0 74 166 124 L 180 124 L 194 124 Q 201.0 74 208 99 Q 215.0 74 222 124 L 236 124 L 250 124 Q 257.0 74 264 99 Q 271.0 74 278 124 L 292 124 L 306 124 Q 313.0 74 320 99 Q 327.0 74 334 124 Q 341.0 29 348 54 Q 355.0 1 362 26 Q 369.0 1 376 96 Q 383.0 15 390 40 Q 397.0 15 404 124 L 418 124 L 432 124 Q 439.0 74 446 99 Q 453.0 74 460 124 L 474 124 L 488 124 Q 495.0 74 502 99 Q 509.0 74 516 124 L 530 124 L 544 124 Q 551.0 74 558 99 Q 565.0 74 572 124 L 586 124 L 600 124 Q 607.0 74 614 99 Q 621.0 74 628 124 L 642 124 L 656 124 Q 663.0 74 670 99 Q 677.0 74 684 124 L 698 124 L 712 124 Q 719.0 74 726 99 Q 733.0 1 740 26 Q 747.0 1 754 124 Q 761.0 71 768 96 Q 778 76 793 40  L 793 124  L 847 124 " fill="none" stroke="none" />
   <use href="#mario">
     <animateMotion dur="20s" repeatCount="indefinite"><mpath href="#parkour-path"/></animateMotion>
   </use>
